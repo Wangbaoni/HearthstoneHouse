@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"
+  /><title>暮色石屋 · UE5 实机</title
+  ><link rel="stylesheet" href="/style.css" /><link rel="icon" href="/house.svg" />
+  <body>
+    <canvas hidden></canvas><video playsinline autoplay muted></video><audio autoplay></audio>
+    <main>
+      <section>
+        <span>中 世 纪 石 屋　 /　UE5</span>
+        <h1>暮色旧染</h1>
+        <p id="status">一楼客厅 · 黄昏</p>
+        <label id="modePicker" hidden
+          >画质
+          <select id="quality">
+            <option value="smooth">高清流畅 · 1080p</option>
+            <option value="detail">细节优先 · 1440p</option>
+            <option value="remote">远程分享 · 1080p 省流</option>
+          </select>
+        </label>
+        <button id="play">进入石屋</button>
+        <p id="guide">
+          WASD 移动　·　鼠标环顾　·　E 交互　·　V 切换视角　·　滚轮缩放　·　Esc 显示菜单
+        </p>
+      </section>
+    </main>
+    <aside hidden>
+      <p id="note"></p>
+      <input readonly aria-label="临时邀请链接" hidden /><button id="copy" hidden>
+        复制邀请链接</button
+      ><button id="stop">结束分享</button>
+    </aside>
+    <output id="perf" hidden></output>
+    <nav hidden>
+      <button id="stats" aria-pressed="false">帧率</button>
+      <button id="invite" hidden>开启分享</button><button id="audio">静音</button
+      ><button id="full">全屏</button><button id="quit">退出</button>
+    </nav>
+    <div id="touch">
+      <div id="pad"><i></i></div>
+      <button id="view">视角</button><button id="jump">跳</button><button id="use">互动</button>
+    </div>
+    <script src="/player.js"></script>
+  </body>
+</html>

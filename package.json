@@ -1,0 +1,19 @@
+{
+  "name": "hearthstonehouse-stream",
+  "version": "1.0.0",
+  "description": "Browser controls and temporary guest sessions for the original Unreal Engine level",
+  "main": "server.cjs",
+  "scripts": {
+    "test": "node --test checks.test.cjs",
+    "start": "node server.cjs",
+    "open": "node launch.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "ssh2": "2.0.0",
+    "ws": "8.23.4"
+  }
+}

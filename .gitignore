@@ -1,0 +1,17 @@
+node_modules/
+runtime/
+tools/
+*.log
+.env*
+*.jpg
+*.png
+*.mp4
+*.uproject
+*.uasset
+*.umap
+*.blend
+*.exe
+*.lnk
+*.pem
+*.key
+.DS_Store
